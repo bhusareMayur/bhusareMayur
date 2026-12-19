@@ -44,11 +44,11 @@ DSA        : LeetCode Knight | Contest Rating 1960+ | Top 3.11% Globally
 
 | Project | Role & Impact | Link |
 | :--- | :--- | :---: |
+| **GitHub MCP Server** | **Contributor** - Fixed late OAuth elicitation decline races after flow completion, failure, or timeout by making idle `Manager.Cancel` a no-op and checking `mgr.HasToken()` on fallback; added off-lock single-flight refresh (`refreshFlight`), `tokenGeneration` rechecks, terminal vs. retryable error classification (preserving credentials on `408`, `429`, `5xx`, and `403` with `Retry-After`), and concurrent recovery/middleware tests. | [PR #4101](https://github.com/github/github-mcp-server/pull/4101) |
 | **Grafana Tempo** | **Contributor** - Fixed silent `io.EOF` masking in `vparquet5` and `vparquet4` `MultiBlockIterator` by propagating storage/read errors from `Next` via `(bool, error)` returns from `done`; added unit tests for bookmark failure and exhaustion paths. | [PR #8613](https://github.com/grafana/tempo/pull/8613) |
-| **Supabase Terraform Provider** | **Contributor**- Fixed `supabase_settings.network` CIDR state drift with canonical prefix matching, plan-time `ValidateConfig` diagnostics, and acceptance tests; added endpoint validation and regression tests for `SUPABASE_API_ENDPOINT`. | [PR #492](https://github.com/supabase/terraform-provider-supabase/pull/492) · [PR #352](https://github.com/supabase/terraform-provider-supabase/pull/352) |
+| **Supabase Terraform Provider** | **Contributor** - Fixed `supabase_settings.network` CIDR state drift with canonical prefix matching, plan-time `ValidateConfig` diagnostics, and acceptance tests; added endpoint validation and regression tests for `SUPABASE_API_ENDPOINT`. | [PR #492](https://github.com/supabase/terraform-provider-supabase/pull/492) · [PR #352](https://github.com/supabase/terraform-provider-supabase/pull/352) |
 | **Dedalus Labs Hollywood** | **Contributor & Code Reviewer** - Implemented a `no-unnecessary-needs` lint rule for GitHub Actions with dependency validation, diagnostics, and tests. | [PR #82](https://github.com/dedalus-labs/hollywood/pull/82) |
 | **resilient-queue** | **Maintainer** - Published a lightweight, TypeScript-friendly Node.js/Redis queue library with durable retries, DLQs, idempotency, rate limiting, and stalled-job recovery (**2000+ npm downloads**). Indexed in the XERJ Corpus Hub as a worked example for AI coding agents. | [GitHub](https://github.com/resilient-queue/resilient-queue) · [npm](https://www.npmjs.com/package/@mayurbhusare/resilient-queue) |
-
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:4f46e5,100:7c3aed&height=2" width="100%"/>
 
 ## 🚀 Featured Projects
