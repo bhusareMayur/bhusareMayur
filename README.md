@@ -109,7 +109,8 @@ DSA        : LeetCode Knight | Contest Rating 1960+ | Top 3.11% Globally
 
 <img src="https://streak-stats.demolab.com?user=bhusareMayur&theme=tokyonight&hide_border=true&background=0f172a&ring=7c3aed&fire=a78bfa&currStreakLabel=a78bfa" alt="GitHub streak"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=bhusareMayur&bg_color=0f172a&color=a78bfa&line=7c3aed&point=ffffff&area=true&area_color=4f46e5&hide_border=true" alt="Activity graph" width="100%"/>
+<!-- <img src="https://github-readme-activity-graph.vercel.app/graph?username=bhusareMayur&bg_color=0f172a&color=a78bfa&line=7c3aed&point=ffffff&area=true&area_color=4f46e5&hide_border=true" alt="Activity graph" width="100%"/> -->
+<img src="https://github-profile-trophy.vercel.app/?username=bhusareMayur&theme=onedark&no-frame=true&no-bg=true&row=7&column=7" alt="GitHub trophies" width="100%"/>
 
 </div>
 
