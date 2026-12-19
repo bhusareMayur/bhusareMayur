@@ -1,139 +1,145 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&height=220&text=Mayur%20Bhusare&fontAlign=50&fontAlignY=38&color=gradient&customColorList=12,20,24&desc=Backend%20Distributed%20Systems%20Engineer&descAlignY=58&descSize=20&animation=fadeIn)
+<img src="./assets/header.svg" alt="Mayur Bhusare - Backend & Distributed Systems Engineer" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Backend+Distributed+Systems;Queue+Workers+DLQ;Reliable+Systems+Expect+Failure;GoQueue+Live)](https://git.io/typing-svg)
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&height=45&lines=Go+%7C+Node.js+%7C+Distributed+Systems;OSS+Contributor+%40+Grafana+Tempo+%26+Supabase;Reliable+Systems+Expect+Failure;GoQueue+~2.9k+req%2Fsec+%7C+resilient-queue+2k%2B+downloads" alt="Typing SVG" /></a>
 
 <br/>
 
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mayurbhusare8262@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mayur-bhusare/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-7c3aed?style=for-the-badge&logo=vercel&logoColor=white)](https://bhusaremayur.github.io/portfolio/)
+<!-- [![Coding Profiles](https://img.shields.io/badge/Coding_Profiles-0f172a?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://codolio.com/profile/mayurbhusare) -->
 [![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/bhusareMayur/badge.svg)](https://hub.xerj.org/contributors/bhusareMayur)
 
-![Profile Views](https://komarev.com/ghpvc/?username=bhusareMayur&color=7c3aed&style=flat-square&label=Profile+Views)
+<br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=bhusareMayur&color=7c3aed&style=for-the-badge&label=PROFILE+VIEWS)
+![Followers](https://img.shields.io/github/followers/bhusareMayur?style=for-the-badge&logo=github&color=4f46e5&labelColor=0f172a)
+![Stars](https://img.shields.io/github/stars/resilient-queue/resilient-queue?style=for-the-badge&logo=github&label=resilient-queue%20Stars&color=7c3aed&labelColor=0f172a)
+![npm](https://img.shields.io/npm/dt/@mayurbhusare/resilient-queue?style=for-the-badge&logo=npm&label=npm%20downloads&color=CB3837&labelColor=0f172a)
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:4f46e5,100:7c3aed&height=2" width="100%"/>
 
-## 🧑‍💻 About Me
+## <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="28"/> About Me
 
 ```yaml
-name     : Mayur Bhusare
-role     : Backend & Distributed Systems Engineer
-location : Pune, India
-status   : GoQueue live - 2.9k req/sec, zero job loss
-focus    : Systems that survive real-world failure
-DSA      : LeetCode Knight | Contest Rating 1960+ | Top 3.05% Globally | CodeForces Pupil
+name       : Mayur Bhusare
+role       : Backend & Distributed Systems Engineer
+location   : Pune, India
+education  : B.Tech. Computer Engineering (Expected Jun 2027) | CGPA: 9.00/10
+opensource : Grafana Tempo · Supabase Terraform Provider · Dedalus Labs Hollywood
+packages   : resilient-queue (npm · 2000+ downloads)
+focus      : Go, Node.js, queueing primitives, observability & failure recovery
+DSA        : LeetCode Knight | Contest Rating 1960+ | Top 3.11% Globally
 ```
 
-I don't just write backend code - I **engineer reliability**.
+> I don't just write backend code - I **engineer reliability**. I focus on understanding *why* distributed systems fail and building primitives that help them recover cleanly.
 
-My obsession is understanding *why* systems fail
-and building primitives that make them **recover**.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:4f46e5,100:7c3aed&height=2" width="100%"/>
 
-- Deep into queues, retries, DLQs, idempotency
-- Building production infra in Go
-- Heavy focus on observability and failure modes
-- Always learning beyond coursework
+## 🌍 Open Source
 
----
+| Project | Role & Impact | Link |
+| :--- | :--- | :---: |
+| **Grafana Tempo** | **Contributor** - Fixed silent `io.EOF` masking in `vparquet5` and `vparquet4` `MultiBlockIterator` by propagating storage/read errors from `Next` via `(bool, error)` returns from `done`; added unit tests for bookmark failure and exhaustion paths. | [PR #8613](https://github.com/grafana/tempo/pull/8613) |
+| **Supabase Terraform Provider** | **Contributor**- Fixed `supabase_settings.network` CIDR state drift with canonical prefix matching, plan-time `ValidateConfig` diagnostics, and acceptance tests; added endpoint validation and regression tests for `SUPABASE_API_ENDPOINT`. | [PR #492](https://github.com/supabase/terraform-provider-supabase/pull/492) · [PR #352](https://github.com/supabase/terraform-provider-supabase/pull/352) |
+| **Dedalus Labs Hollywood** | **Contributor & Code Reviewer** - Implemented a `no-unnecessary-needs` lint rule for GitHub Actions with dependency validation, diagnostics, and tests. | [PR #82](https://github.com/dedalus-labs/hollywood/pull/82) |
+| **resilient-queue** | **Maintainer** - Published a lightweight, TypeScript-friendly Node.js/Redis queue library with durable retries, DLQs, idempotency, rate limiting, and stalled-job recovery (**2000+ npm downloads**). Indexed in the XERJ Corpus Hub as a worked example for AI coding agents. | [GitHub](https://github.com/bhusareMayur/resilient-queue) · [npm](https://www.npmjs.com/package/@mayurbhusare/resilient-queue) |
 
-## ⚡ Tech Stack
-
-**Languages:** Go (Golang), JavaScript, Java, Python
-
-**Backend & APIs:** Go, Node.js, Express.js, REST APIs, Microservices-oriented design
-
-**Distributed Systems:** Redis, RabbitMQ, Concurrent Worker Pools, Retry Orchestration, DLQ, Visibility Timeout, Async Processing
-
-**Observability:** Prometheus, Grafana, Structured Logging
-
-**Reliability:** Fault Tolerance, Idempotency, Rate Limiting, Graceful Shutdown, Backpressure, Load Shedding
-
-**Databases:** PostgreSQL, MongoDB, MySQL
-
-**Cloud & Infra:** Docker, AWS (EC2, S3, RDS, Lambda), Linux
-
-**Testing & Tools:** k6 (Load Testing), Git, Postman
-
-**Fundamentals:** System Design, OS, DBMS, Computer Networks, OOP
-
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:4f46e5,100:7c3aed&height=2" width="100%"/>
 
 ## 🚀 Featured Projects
 
-### GoQueue - Distributed Background Job Processing Engine
+### ⚙️ GoQueue - Distributed Background Job Processing Engine
 `Go` `Redis` `PostgreSQL` `Docker` `Prometheus` `Grafana` `k6`
 
-Architected a distributed background job engine in Go (inspired by Sidekiq/BullMQ) using Redis for high-throughput queueing and PostgreSQL for durable job state; supports fan-out, priority queues, and deferred scheduling. Built concurrent worker pools with goroutines: exponential backoff retry, DLQ routing, visibility timeouts, graceful shutdown, stuck-job recovery via background reaper, and backpressure via queue-depth monitoring. Instrumented Prometheus/Grafana dashboards (queue depth, throughput, retry rates, worker utilization, p50/p95/p99 latency); k6 load-tested to 10k concurrent submissions at ~2.9k req/sec with zero crashes or job loss.
+- Architected a distributed job-processing engine in Go using **Redis** for queueing and **PostgreSQL** for job state, supporting fan-out, priority queues, and deferred scheduling.
+- Implemented concurrent worker pools with Go goroutines, exponential-backoff retries, DLQ routing, visibility timeouts, graceful shutdown, and stuck-job recovery via a background reaper.
+- Built **Prometheus & Grafana** dashboards tracking queue depth, throughput, retry rates, worker utilization, and latency; load-tested with k6 at **~2.9k req/sec** with zero crashes or job loss.
 
-[GitHub](https://github.com/bhusareMayur/GoQueue)
+[![GoQueue](https://img.shields.io/badge/GitHub-GoQueue-7c3aed?style=for-the-badge&logo=github&logoColor=white&labelColor=0f172a)](https://github.com/bhusareMayur/GoQueue)
 
-### Scalable Multi-Channel Notification System
+### 📨 Scalable Multi-Channel Notification System
 `Node.js` `RabbitMQ` `Docker` `MySQL` `k6`
 
-Designed an asynchronous notification pipeline for Email/SMS/Push channels using RabbitMQ fanout exchanges with per-channel retry handling, DLQ isolation, and idempotent consumers. Sustained p99 delivery latency under 450ms under load testing with zero message loss across all retry and failure scenarios.
+- Engineered an asynchronous notification pipeline for email, SMS, and push channels using **RabbitMQ** with channel-specific retries, dead-letter queues, and idempotent consumers.
+- Recorded **p99 notification-processing latency below 450 ms** under load testing with zero observed message loss across tested retry and failure scenarios.
 
-[GitHub](https://github.com/bhusareMayur/notification-system)
+[![Notification System](https://img.shields.io/badge/GitHub-notification--system-4f46e5?style=for-the-badge&logo=github&logoColor=white&labelColor=0f172a)](https://github.com/bhusareMayur/notification-system)
 
-### JobPulse - Real-Time Job Market Demand Platform
-`Node.js` `Express` `PostgreSQL` `Redis`
-
-Decoupled background worker ingesting 100+ job listings daily across 40+ CS roles without blocking the request path. Redis caching cut DB query latency from ~500ms to ~8ms (98% reduction). Enforced per-IP rate limiting at 60 req/min to prevent abuse under high-concurrency campus-scale traffic.
-
-[GitHub](https://github.com/bhusareMayur/JobPulse)
-
-### resilient-queue - Open Source Redis Job Queue
-`Node.js` `Redis` `BLPOP` `Semantic Versioning`
-
-Published a Redis-backed queue library with retry orchestration, DLQ routing, idempotency guards, and graceful shutdown, available on npm with 500+ downloads. Managed semantic versioning and community contributions.
-
-[GitHub](https://github.com/bhusareMayur/resilient-queue) · [npm]([https://www.npmjs.com/package/resilient-queue](https://www.npmjs.com/package/@mayurbhusare/resilient-queue)
-
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:4f46e5,100:7c3aed&height=2" width="100%"/>
 
 ## 💼 Experience
 
-**Backend Developer - Lagnify (Freelance)** · Jun 2025 - Nov 2025
+**Backend Developer - Lagnify (Freelance)** · *Jun 2025 - Nov 2025*
+- Built a 3-module REST API backend (auth, orders, admin) for `lagnify.com` using Node.js and MongoDB.
+- Owned deployment on Render, including DNS configuration, HTTPS provisioning, environment management, and production availability.
 
-- Designed and built a 3-module REST API backend (auth, orders, admin) for lagnify.com using Node.js and MongoDB
-- Owned the full deployment lifecycle on Render: DNS configuration, HTTPS provisioning, environment management, and production monitoring for reliable backend availability
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:4f46e5,100:7c3aed&height=2" width="100%"/>
 
----
+## ⚡ Tech Stack
 
-## 🎓 Education
+<div align="center">
 
-**B.Tech - Computer Engineering**, JSPM RSCOE, Pune - 2023 - 2027 - CGPA: 8.95
+<img src="https://skillicons.dev/icons?i=go,js,java,py,postgres,mysql,mongodb,redis,rabbitmq,nodejs,express,docker,kubernetes,aws,linux,git,prometheus,grafana&perline=9" alt="Tech icons"/>
 
----
+</div>
 
-## 🧠 Engineering Principles
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | `Go` `JavaScript` `Java` `Python` `SQL` |
+| **Backend & APIs** | `Node.js` `Express.js` `REST APIs` `API Gateways` `Microservices` |
+| **Distributed Systems** | `Redis` `RabbitMQ` `Worker Pools` `Concurrency` `Retries` `DLQs` `Async Processing` |
+| **Reliability & Obs.** | `Fault Tolerance` `Idempotency` `Rate Limiting` `Backpressure` `Load Shedding` `Prometheus` `Grafana` |
+| **Databases** | `PostgreSQL` `MySQL` `MongoDB` |
+| **Cloud & Tools** | `Docker` `Kubernetes` `AWS (EC2, S3, RDS, Lambda)` `Linux` `Git` `k6` |
+| **Fundamentals** | `DSA` `Operating Systems` `DBMS` `Computer Networks` `OOP` `System Design` |
 
-- Reliability: expect failure, design for recovery, idempotency first
-- Observability: log everything (structured), trace distributed systems, alert on anomaly
-- Architecture: decouple with queues, retry transient failures, isolate fault zones
-- Philosophy: if it's not tested, it's not working; build for recovery, not perfection; failure is expected
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:4f46e5,100:7c3aed&height=2" width="100%"/>
 
----
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=bhusareMayur&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=a78bfa&icon_color=7c3aed&include_all_commits=true" alt="GitHub stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhusareMayur&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=a78bfa" alt="Top languages"/>
+
+<img src="https://streak-stats.demolab.com?user=bhusareMayur&theme=tokyonight&hide_border=true&background=0f172a&ring=7c3aed&fire=a78bfa&currStreakLabel=a78bfa" alt="GitHub streak"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=bhusareMayur&bg_color=0f172a&color=a78bfa&line=7c3aed&point=ffffff&area=true&area_color=4f46e5&hide_border=true" alt="Activity graph" width="100%"/>
+
+</div>
+
+### 🐍 Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bhusareMayur/bhusareMayur/output/github-snake-dark.svg"/>
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/bhusareMayur/bhusareMayur/output/github-snake.svg" width="100%"/>
+</picture>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:4f46e5,100:7c3aed&height=2" width="100%"/>
 
 ## 🏆 Achievements
 
-- LeetCode Knight | Contest Rating 1960+ | Top 3.05% Globally
-- Weekly Contest 508 - Rank 361/37,970 (Top 0.95%)
-- CodeForces Pupil
-- Recursion 3.0 - Runner-up
-
----
+- 🏅 **LeetCode Knight** - Contest Rating **1960+** | **Top 3.11% globally** | Weekly Contest 508: Rank **361 / 37,970** (Top **0.95%**)
+- 📄 **IEEE Conference Publication (2026)** - *CoastalGuard: A Community-Driven Coastal Hazard Warning System Using NLP*
+- ©️ **Copyright Registered (2025)** - *AI-Based Exam Paper Recognition and Automatic Grading System* ([Certificate](https://drive.google.com/file/d/1iPYp4dcJyFGy87I2OnKSsK44vpekrOmg/view))
+- 🥈 **Recursion 3.0** - Runner-up, National-level coding competition
 
 <div align="center">
 
 <br/>
 
-*- Mayur Bhusare*
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1500&color=C4B5FD&center=true&vCenter=true&width=700&lines=Reliable+systems+are+built+by+engineers+who+expect+failure." alt="Quote" /></a>
 
-> **"Reliable systems are built by engineers who expect failure."**
+*- Mayur Bhusare*
 
 <br/>
 
