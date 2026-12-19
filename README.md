@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" alt="Mayur Bhusare - Backend & Distributed Systems Engineer" width="100%"/>
+<img src="/header.svg" alt="Mayur Bhusare - Backend & Distributed Systems Engineer" width="100%"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&height=45&lines=Go+%7C+Node.js+%7C+Distributed+Systems;OSS+Contributor+%40+Grafana+Tempo+%26+Supabase;Reliable+Systems+Expect+Failure;GoQueue+~2.9k+req%2Fsec+%7C+resilient-queue+2k%2B+downloads" alt="Typing SVG" /></a>
 
