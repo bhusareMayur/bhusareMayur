@@ -134,7 +134,7 @@ DSA        : LeetCode Knight | Contest Rating 1960+ | Top 3.11% Globally
 - 🏅 **LeetCode Knight** - Contest Rating **1960+** | **Top 3.11% globally** | Weekly Contest 508: Rank **361 / 37,970** (Top **0.95%**)
 - 📄 **IEEE Conference Publication (2026)** - *CoastalGuard: A Community-Driven Coastal Hazard Warning System Using NLP*
 - ©️ **Copyright Registered (2025)** - *AI-Based Exam Paper Recognition and Automatic Grading System* ([Certificate](https://drive.google.com/file/d/1iPYp4dcJyFGy87I2OnKSsK44vpekrOmg/view))
-- 🥈 **Recursion 3.0** - Runner-up, National-level coding competition
+- 🥈 **Recursion 3.0** -  Runner-up out of 100 teams, National-level coding competition
 
 <div align="center">
 
