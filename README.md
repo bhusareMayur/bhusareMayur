@@ -32,7 +32,7 @@ name       : Mayur Bhusare
 role       : Backend & Distributed Systems Engineer
 location   : Pune, India
 education  : B.Tech. Computer Engineering (Expected Jun 2027) | CGPA: 9.00/10
-opensource : GitHub MCP Server . Grafana Tempo · Supabase Terraform Provider · Dedalus Labs Hollywood
+opensource : GitHub MCP Server . Grafana Tempo · Supabase Terraform Provider · Canonical LXD · Dedalus Labs Hollywood
 packages   : resilient-queue (npm · 2000+ downloads)
 focus      : Go, Node.js, queueing primitives, observability & failure recovery
 DSA        : LeetCode Knight | Contest Rating 1960+ | Top 3.11% Globally
